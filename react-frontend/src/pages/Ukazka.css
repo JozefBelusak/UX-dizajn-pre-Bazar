@@ -1,0 +1,266 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background: white;
+  color: #1E1E1E;
+}
+
+/* Header Styles */
+header {
+  background: #94CC2C;
+  box-shadow: 0px 4px 1px rgba(0, 0, 0, 0.25);
+  padding: 10px 0;
+}
+
+.ukazka-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Celá výška stránky */
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center; /* Align items vertically */
+  justify-content: space-between; /* Space out items horizontally */
+}
+
+/* Logo Container */
+.logo-container {
+  position: relative;
+  width: 71px; /* Width of the "H" */
+  height: 86px; /* Height of the "H" */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+/* "H" Style */
+.logo-H {
+  font-size: 96px;
+  font-family: Inter, sans-serif;
+  font-weight: 400;
+  color: white;
+  line-height: 96px;
+  margin: 0;
+  padding: 0;
+}
+
+/* "IKING" Style */
+.logo-IKING {
+  font-size: 11px;
+  font-family: Inter, sans-serif;
+  font-weight: 400;
+  color: white;
+  line-height: 11px;
+  position: absolute;
+  top: 52px; /* Position below the "H" */
+  left: 22px; /* Align with the "H" */
+}
+
+.search-box input {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: none;
+  font-size: 16px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1200px; /* Maximálna šírka obsahu */
+  margin: 0 auto; /* Centrovanie obsahu */
+  padding: 20px;
+}
+
+.content-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.product-layout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.product-image-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.main-image {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+  
+}
+
+.thumbnails {
+  display: flex;
+  gap: 10px;
+}
+
+.thumbnail-image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+  
+}
+
+.product-info-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.product-info-section h3 {
+  text-align: left;
+  font-size: 24px;
+  margin: 0;
+}
+
+.line-separator {
+  width: 100%;
+  height: 1px;
+  background: #ccc;
+}
+
+.product-price {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.price-value {
+  background: black;
+  color: white;
+  padding: 0 10px;
+  border-radius: 4px;
+}
+
+.contact-info {
+  gap: 5px;
+  font-size: 16px;
+}
+
+.contact-info a {
+  color: #444;
+  text-decoration: none;
+}
+
+/* Description Section */
+.product-description {
+  text-align: left;
+  font-size: 18px;
+  line-height: 1.6;
+  background: #f9f9f9;
+  padding: 15px;
+  border: 1px solid #ddd;
+  
+}
+
+
+.actions {
+  display: flex;
+  flex-direction: column; /* Align items vertically */
+  align-items: center; /* Center horizontally */
+  justify-content: center; /* Center vertically */
+  gap: 20px; /* Add some space between the text and the button */
+  margin-top: 20px;
+}
+
+.actions .submit-text {
+  font-size: 32px;
+  font-weight: bold;
+  color: #87CA0B;
+  text-align: center;
+  transition: color 0.3s ease, transform 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.actions .submit-text:hover {
+  color: #5A9C0B; /* Darker shade of green on hover */
+  transform: scale(1.1); /* Slightly enlarges the text */
+  cursor: pointer; /* Changes cursor to pointer to indicate interactivity */
+}
+
+
+  footer {
+    background: #f8d43c;
+    padding: 20px;
+    text-align: center;
+  }
+  .footer-inner {
+    max-width:1200px;
+    margin:0 auto;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+  }
+
+  .social {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+  }
+  
+  .social-icon {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+  
+  .social-icon:hover {
+    transform: scale(1.1);
+  }
+  
+
+  .footer-links {
+    display:flex;
+    gap:30px;
+  }
+
+  .footer-links div {
+    color:#94CC2C;
+    font-size:24px;
+    cursor:pointer;
+  }
+
+  @media(max-width:767px) {
+    .product-top {
+      flex-direction:column;
+    }
+    .product-info h3 {
+      font-size:32px;
+    }
+    .product-description {
+      font-size:20px;
+    }
+    .actions .submit-text {
+      font-size:32px;
+    }
+  }

@@ -1,0 +1,287 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background: white;
+  color: #1E1E1E;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%; /* Full viewport height */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header Styles */
+header {
+  background: #94CC2C;
+  box-shadow: 0px 4px 1px rgba(0, 0, 0, 0.25);
+  padding: 10px 0;
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center; /* Align items vertically */
+  justify-content: space-between; /* Space out items horizontally */
+}
+
+/* Logo Container */
+.logo-container {
+  position: relative;
+  width: 71px; /* Width of the "H" */
+  height: 86px; /* Height of the "H" */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+/* "H" Style */
+.logo-H {
+  font-size: 96px;
+  font-family: Inter, sans-serif;
+  font-weight: 400;
+  color: white;
+  line-height: 96px;
+  margin: 0;
+  padding: 0;
+}
+
+/* "IKING" Style */
+.logo-IKING {
+  font-size: 11px;
+  font-family: Inter, sans-serif;
+  font-weight: 400;
+  color: white;
+  line-height: 11px;
+  position: absolute;
+  top: 52px; /* Position below the "H" */
+  left: 22px; /* Align with the "H" */
+}
+
+.search-box input {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: none;
+  font-size: 16px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+}
+
+
+  main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 15px;
+  }
+
+  main {
+    flex: 1; /* Obsah sa roztiahne, aby vyplnil priestor nad footerom */
+  }
+  
+
+  .new-ad-content {
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .new-ad-content h2 {
+    font-size:32px;
+    font-weight:700;
+    margin:0;
+  }
+
+  .categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    justify-items: center;
+   }
+
+  .category-card {
+    border:1px solid rgba(0,0,0,0.13);
+    background:white;
+    border-radius:4px;
+    padding:20px;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+    cursor:pointer;
+  }
+
+  .category-card img {
+    max-width:100%;
+    height:auto;
+  }
+
+  .category-card div {
+    font-size:20px;
+    font-weight:400;
+    color:black;
+  }
+
+  .selector-stav {
+    display:inline-flex;
+    align-items:center;
+    border:1px solid #B3B3B3;
+    padding:4px 8px;
+    gap:12px;
+    cursor:pointer;
+    width:max-content;
+  }
+
+  .selector-stav span {
+    font-size:20px;
+    color:black;
+  }
+
+.selector-stav .arrow {
+    width:10px; height:10px;
+    border-bottom:1px solid #B3B3B3;
+    border-right:1px solid #B3B3B3;
+    transform:rotate(-45deg);
+  }
+
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+.selector-stav {
+    border:1px solid #B3B3B3;
+    padding:8px 12px;
+    cursor:pointer;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+}
+.continue-button {
+    width:80px; height:80px;
+    border:3px solid #B3B3B3;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+  /* Pokračovať tlačidlo (PokraOva) */
+  .continue-button {
+    width:80px; height:80px;
+    border:3px solid #B3B3B3;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    margin-left:auto;
+  }
+
+  .continue-button {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .continue-icon {
+    width: 100%; /* Or a fixed size like 50px */
+    height: auto;
+  }
+  #page-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Celá výška viewportu */
+  }
+  /* Footer */
+  footer {
+    background: #F8D43C;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .footer-inner {
+    max-width:1200px;
+    margin:0 auto;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+  }
+
+  
+  .social {
+    display:flex; gap:10px;
+  }
+
+  .social-btn {
+    width:50px; height:50px;
+    background:#94CC2C;
+    border-radius:4px;
+    box-shadow:0 4px 4px rgba(0,0,0,0.25);
+    cursor:pointer;
+  }
+
+  .footer-links {
+    display:flex;
+    gap:30px;
+  }
+
+  .footer-links div {
+    color:#94CC2C;
+    font-size:24px;
+    cursor:pointer;
+  }
+
+  @media (max-width:767px) {
+    .categories-grid {
+      grid-template-columns:1fr;
+    }
+  }
+
+  .category-card.active,
+.condition-card.active {
+  border: 2px solid #94cc2c;
+  background-color: #e8f7e8;
+}
+
+.category-card:hover,
+.condition-card:hover {
+  cursor: pointer;
+  background-color: #f0f0f0;
+}
+
+.condition-card {
+  padding: 10px;
+  border: 1px solid #b3b3b3;
+  text-align: center;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.conditions-grid {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.icon.disabled {
+  pointer-events: none;
+}
